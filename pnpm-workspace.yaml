@@ -31,7 +31,7 @@ catalog:
   "framer-motion": "^13.4.6"
   jest: "^30.5.2"
   # Next
-  next: "^16.3.8"
+  next: "^16.4.5"
   prisma: "^7.10.0"
   # React
   react: "^19.3.0"
@@ -41,7 +41,7 @@ catalog:
   tsx: "^4.23.15"
   typescript: "^6.0.3"
   # Validation & data
-  zod: "^4.6.5"
+  zod: "^4.6.6"
 
 # Security patches for transitive deps pinned by upstream packages.
 # Remove each entry once the parent package ships the fix.
